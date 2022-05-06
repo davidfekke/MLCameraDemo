@@ -103,7 +103,7 @@ class MLCameraViewController: UIViewController, AVCaptureVideoDataOutputSampleBu
             return
         }
         var requestOptions: [VNImageOption: Any] = [:]
-        if let cameraIntrinsicData = CMGetAttachment(sampleBuffer, kCMSampleBufferAttachmentKey_CameraIntrinsicMatrix, nil) {
+        if let cameraIntrinsicData = CMGetAttachment(sampleBuffer, key: kCMSampleBufferAttachmentKey_CameraIntrinsicMatrix, attachmentModeOut: nil) {
             requestOptions = [.cameraIntrinsics: cameraIntrinsicData]
         }
         // Run the Core ML classifier - results in handleClassification method
@@ -120,7 +120,8 @@ class MLCameraViewController: UIViewController, AVCaptureVideoDataOutputSampleBu
     lazy var classificationRequest: VNCoreMLRequest = {
         // Load the ML model through its generated class and create a Vision request for it.
         do {
-            let model = try VNCoreMLModel(for: Inceptionv3().model)
+            let modelConfig = MLModelConfiguration()
+            let model = try VNCoreMLModel(for: Inceptionv3(configuration: modelConfig).model)
             let request = VNCoreMLRequest(model: model, completionHandler: self.handleClassification)
             request.imageCropAndScaleOption = VNImageCropAndScaleOption.centerCrop
             return request
