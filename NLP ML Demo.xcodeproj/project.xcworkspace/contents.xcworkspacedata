@@ -2,6 +2,6 @@
 <Workspace
    version = "1.0">
    <FileRef
-      location = "self:MLCamera.xcodeproj">
+      location = "self:/Users/davidfekke/Documents/xcode/MLCameraDemo/NLP ML Demo.xcodeproj">
    </FileRef>
 </Workspace>

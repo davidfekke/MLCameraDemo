@@ -22,7 +22,7 @@
 /* Begin PBXFileReference section */
 		9F5B67AB1EF082A900DDD0ED /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		9F839AC91EF068020090C904 /* AVCaptureDevice+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AVCaptureDevice+Extension.swift"; sourceTree = "<group>"; };
-		9F8E024D1EEF2EFA00CCE533 /* MLCamera.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MLCamera.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F8E024D1EEF2EFA00CCE533 /* NLP ML Demo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "NLP ML Demo.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		9F8E02501EEF2EFA00CCE533 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		9F8E02521EEF2EFA00CCE533 /* MLCameraViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MLCameraViewController.swift; sourceTree = "<group>"; };
 		9F8E02551EEF2EFA00CCE533 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
@@ -67,7 +67,7 @@
 		9F8E024E1EEF2EFA00CCE533 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				9F8E024D1EEF2EFA00CCE533 /* MLCamera.app */,
+				9F8E024D1EEF2EFA00CCE533 /* NLP ML Demo.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -92,9 +92,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		9F8E024C1EEF2EFA00CCE533 /* MLCamera */ = {
+		9F8E024C1EEF2EFA00CCE533 /* NLP ML Demo */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9F8E025F1EEF2EFA00CCE533 /* Build configuration list for PBXNativeTarget "MLCamera" */;
+			buildConfigurationList = 9F8E025F1EEF2EFA00CCE533 /* Build configuration list for PBXNativeTarget "NLP ML Demo" */;
 			buildPhases = (
 				9F8E02491EEF2EFA00CCE533 /* Sources */,
 				9F8E024A1EEF2EFA00CCE533 /* Frameworks */,
@@ -104,9 +104,9 @@
 			);
 			dependencies = (
 			);
-			name = MLCamera;
+			name = "NLP ML Demo";
 			productName = MLCamera;
-			productReference = 9F8E024D1EEF2EFA00CCE533 /* MLCamera.app */;
+			productReference = 9F8E024D1EEF2EFA00CCE533 /* NLP ML Demo.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -125,7 +125,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 9F8E02481EEF2EFA00CCE533 /* Build configuration list for PBXProject "MLCamera" */;
+			buildConfigurationList = 9F8E02481EEF2EFA00CCE533 /* Build configuration list for PBXProject "NLP ML Demo" */;
 			compatibilityVersion = "Xcode 8.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -138,7 +138,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				9F8E024C1EEF2EFA00CCE533 /* MLCamera */,
+				9F8E024C1EEF2EFA00CCE533 /* NLP ML Demo */,
 			);
 		};
 /* End PBXProject section */
@@ -337,7 +337,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		9F8E02481EEF2EFA00CCE533 /* Build configuration list for PBXProject "MLCamera" */ = {
+		9F8E02481EEF2EFA00CCE533 /* Build configuration list for PBXProject "NLP ML Demo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				9F8E025D1EEF2EFA00CCE533 /* Debug */,
@@ -346,7 +346,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		9F8E025F1EEF2EFA00CCE533 /* Build configuration list for PBXNativeTarget "MLCamera" */ = {
+		9F8E025F1EEF2EFA00CCE533 /* Build configuration list for PBXNativeTarget "NLP ML Demo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				9F8E02601EEF2EFA00CCE533 /* Debug */,

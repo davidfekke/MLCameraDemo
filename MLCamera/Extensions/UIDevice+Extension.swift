@@ -32,7 +32,7 @@ extension UIDevice {
     /// Subscribes target to default NotificationCenter .UIDeviceOrientationDidChange
     class func subscribeToDeviceOrientationNotifications(_ target: AnyObject, selector: Selector) {
         let center = NotificationCenter.default
-        let name =  NSNotification.Name.UIDeviceOrientationDidChange
+        let name =  UIDevice.orientationDidChangeNotification
         let selector = selector
         center.addObserver(target, selector: selector, name: name, object: nil)
     }
