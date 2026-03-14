@@ -121,7 +121,8 @@ class MLCameraViewController: UIViewController, AVCaptureVideoDataOutputSampleBu
         // Load the ML model through its generated class and create a Vision request for it.
         do {
             let modelConfig = MLModelConfiguration()
-            let model = try VNCoreMLModel(for: Inceptionv3(configuration: modelConfig).model)
+            // let model = try VNCoreMLModel(for: Inceptionv3(configuration: modelConfig).model)
+            let model = try VNCoreMLModel(for: MobileNetV2(configuration: modelConfig).model)
             let request = VNCoreMLRequest(model: model, completionHandler: self.handleClassification)
             request.imageCropAndScaleOption = VNImageCropAndScaleOption.centerCrop
             return request

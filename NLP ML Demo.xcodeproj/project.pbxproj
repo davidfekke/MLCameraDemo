@@ -17,6 +17,7 @@
 		9F8E02631EEF2FE200CCE533 /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F8E02621EEF2FE200CCE533 /* CameraPreviewView.swift */; };
 		9F97F1521EF00EBA0032A6A3 /* UIDevice+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F97F1511EF00EBA0032A6A3 /* UIDevice+Extension.swift */; };
 		9FBCF3401EF031E000AF6698 /* ClassificationResultsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FBCF33F1EF031E000AF6698 /* ClassificationResultsViewController.swift */; };
+		B251866F2F65D01900478245 /* MobileNetV2.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = B251866E2F65D01900478245 /* MobileNetV2.mlmodel */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -33,6 +34,7 @@
 		9F97F1511EF00EBA0032A6A3 /* UIDevice+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIDevice+Extension.swift"; sourceTree = "<group>"; };
 		9FBCF33F1EF031E000AF6698 /* ClassificationResultsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassificationResultsViewController.swift; sourceTree = "<group>"; };
 		9FEDE4F51EF000270075BC15 /* Inceptionv3.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = Inceptionv3.mlmodel; sourceTree = "<group>"; };
+		B251866E2F65D01900478245 /* MobileNetV2.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = MobileNetV2.mlmodel; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +77,7 @@
 		9F8E024F1EEF2EFA00CCE533 /* MLCamera */ = {
 			isa = PBXGroup;
 			children = (
+				B251866E2F65D01900478245 /* MobileNetV2.mlmodel */,
 				9F8E02501EEF2EFA00CCE533 /* AppDelegate.swift */,
 				9F8E02621EEF2FE200CCE533 /* CameraPreviewView.swift */,
 				9F8E02521EEF2EFA00CCE533 /* MLCameraViewController.swift */,
@@ -163,6 +166,7 @@
 			files = (
 				9F8E02531EEF2EFA00CCE533 /* MLCameraViewController.swift in Sources */,
 				9F8E02631EEF2FE200CCE533 /* CameraPreviewView.swift in Sources */,
+				B251866F2F65D01900478245 /* MobileNetV2.mlmodel in Sources */,
 				9FBCF3401EF031E000AF6698 /* ClassificationResultsViewController.swift in Sources */,
 				9F839ACA1EF068020090C904 /* AVCaptureDevice+Extension.swift in Sources */,
 				9F97F1521EF00EBA0032A6A3 /* UIDevice+Extension.swift in Sources */,
@@ -312,6 +316,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				DEVELOPMENT_TEAM = JXRDDKQ33V;
 				INFOPLIST_FILE = MLCamera/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = uk.co.stringcode.MLCamera;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -326,6 +331,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				DEVELOPMENT_TEAM = JXRDDKQ33V;
 				INFOPLIST_FILE = MLCamera/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				PRODUCT_BUNDLE_IDENTIFIER = uk.co.stringcode.MLCamera;
 				PRODUCT_NAME = "$(TARGET_NAME)";
